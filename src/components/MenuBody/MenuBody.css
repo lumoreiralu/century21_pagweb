@@ -1,0 +1,13 @@
+.drop-body {
+    background-color: #ffffff !important; 
+    color: #333333 !important;            
+    border: 1px solid #ced4da !important;
+    border-radius: 0px;                 
+    height: 100%;                     
+}
+
+
+.drop-body:hover {
+    background-color: #f8f9fa !important;
+    color: #000000 !important;
+}
